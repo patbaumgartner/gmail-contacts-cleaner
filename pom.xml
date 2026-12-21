@@ -58,7 +58,7 @@
     <spring-javaformat.version>0.0.48</spring-javaformat.version>
 
     <!-- Security & Dependency Management Plugins -->
-    <dependency-check.version>13.0.0</dependency-check.version>
+    <dependency-check.version>13.1.0</dependency-check.version>
     <!-- Fail on High (7.0) and above. dependency-check only runs in the scheduled
     `security` workflow, so a newly published CVE never blocks an unrelated PR.
     Accepted risks belong in .mvn/owasp-suppression.xml with a justification. -->
